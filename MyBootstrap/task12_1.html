@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 1 - Navbar and Cards</title>
+  <!-- bootstrap css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- navbar: collapses on phones because of navbar-expand-md -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images/logo.svg" alt="logo" width="32" height="32" class="me-2">
+        Boundary Club
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cards">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#special">Featured</a></li>
+          <li class="nav-item"><a class="nav-link disabled" aria-disabled="true">Shop (soon)</a></li>
+          <!-- dropdown with three items and a divider -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="#">Fixtures</a></li>
+              <li><a class="dropdown-item" href="#">Players</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Contact</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    <h1 id="cards" class="mb-4">Club Gallery</h1>
+
+    <!-- grid of six cards, all equal height because of h-100 -->
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-header">Match report</div>
+          <img src="images/photo1.svg" class="card-img-top" alt="match day">
+          <div class="card-body">
+            <h5 class="card-title">Match Day</h5>
+            <p class="card-text">We won the inter-department final by 12 runs in the last over.</p>
+            <a href="#" class="btn btn-primary">Read more</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/photo2.svg" class="card-img-top" alt="net practice">
+          <div class="card-body">
+            <h5 class="card-title">Net Practice</h5>
+            <p class="card-text">Practice every Tuesday and Thursday at 4 pm. Bring your own bat if you have one.</p>
+            <a href="#" class="btn btn-success">Join session</a>
+          </div>
+          <div class="card-footer text-body-secondary">Updated 2 days ago</div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/photo3.svg" class="card-img-top" alt="trophy night">
+          <div class="card-body">
+            <h5 class="card-title">Trophy Night</h5>
+            <p class="card-text">Prize distribution happened on Friday. Congratulations to all winners!</p>
+            <a href="#" class="btn btn-danger">See photos</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-header bg-warning-subtle">Team news</div>
+          <img src="images/photo4.svg" class="card-img-top" alt="team huddle">
+          <div class="card-body">
+            <h5 class="card-title">Team Huddle</h5>
+            <p class="card-text">New captain and vice captain were chosen for the winter season.</p>
+            <a href="#" class="btn btn-warning">Meet the team</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/photo5.svg" class="card-img-top" alt="coaching">
+          <div class="card-body">
+            <h5 class="card-title">Coaching</h5>
+            <p class="card-text">Learn batting and bowling basics from our senior players.</p>
+            <a href="#" class="btn btn-secondary">Book a slot</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/photo6.svg" class="card-img-top" alt="ground crew">
+          <div class="card-body">
+            <h5 class="card-title">Ground Crew</h5>
+            <p class="card-text">Volunteers who keep the pitch ready. A big thank you to them.</p>
+            <a href="#" class="btn btn-info">Volunteer</a>
+          </div>
+          <div class="card-footer text-body-secondary">Always welcome</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="special" class="mt-5 mb-3">Featured</h2>
+    <div class="row g-4">
+
+      <!-- horizontal card -->
+      <div class="col-12 col-lg-6">
+        <div class="card h-100">
+          <div class="row g-0 h-100">
+            <div class="col-md-5">
+              <img src="images/photo4.svg" class="img-fluid rounded-start h-100 w-100" style="object-fit: cover;" alt="captain">
+            </div>
+            <div class="col-md-7">
+              <div class="card-body">
+                <h5 class="card-title">Captain's Message</h5>
+                <p class="card-text">Play hard, play fair and enjoy the game. Our doors are open to every student.</p>
+                <p class="card-text"><small class="text-body-secondary">Posted by Wasif Iqbal</small></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- card with image overlay -->
+      <div class="col-12 col-lg-6">
+        <div class="card text-bg-dark h-100">
+          <img src="images/photo1.svg" class="card-img h-100" style="object-fit: cover; min-height: 220px;" alt="final">
+          <div class="card-img-overlay d-flex flex-column justify-content-end">
+            <h5 class="card-title">Season Final</h5>
+            <p class="card-text">Saturday, 6 pm at the main ground. Come and cheer for us!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

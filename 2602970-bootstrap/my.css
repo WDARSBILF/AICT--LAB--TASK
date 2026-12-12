@@ -1,0 +1,39 @@
+/* my own css - loaded AFTER bootstrap so it can change things */
+
+/* changed bootstrap variable: main colour becomes cricket-ball red */
+:root {
+  --bs-primary: #b3202a;
+  --bs-primary-rgb: 179, 32, 42;
+  --bs-link-color: #b3202a;
+  --pitch: #2f6b3a;
+}
+
+/* 1. smooth scrolling for the nav links */
+html { scroll-behavior: smooth; }
+
+/* 2. buttons that use btn-primary get the new red */
+.btn-primary {
+  --bs-btn-bg: #b3202a;
+  --bs-btn-border-color: #b3202a;
+  --bs-btn-hover-bg: #8f1921;
+  --bs-btn-hover-border-color: #8f1921;
+  --bs-btn-active-bg: #7a141b;
+  --bs-btn-active-border-color: #7a141b;
+}
+
+/* 3. navbar and footer use a deep pitch green */
+.bg-pitch { background-color: var(--pitch) !important; }
+
+/* 4. carousel images keep the same height on every screen */
+.hero-img { height: 60vh; min-height: 320px; object-fit: cover; }
+
+/* 5. cards lift a little when the mouse is over them */
+.club-card { transition: transform .2s, box-shadow .2s; }
+.club-card:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .15); }
+
+/* 6. section headings get a red line under them */
+.section-title { border-bottom: 3px solid var(--bs-primary); display: inline-block; padding-bottom: .25rem; margin-bottom: 1.5rem; }
+
+/* 7. footer links */
+.footer-link { color: #cfe3d3; text-decoration: none; }
+.footer-link:hover { color: #fff; text-decoration: underline; }
